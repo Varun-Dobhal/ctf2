@@ -1,0 +1,71 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+enum Role {
+  USER
+  ADMIN
+  SUPER_USER
+  BOSS
+}
+
+model Team {
+  id             String      @id @default(cuid())
+  team_id        String      @unique
+  password       String
+  role           Role        @default(USER)
+  score          Int         @default(0)
+  last_solve_time DateTime?
+
+  submissions    Submission[]
+
+  @@index([score])
+}
+
+model Challenge {
+  id              String      @id @default(cuid())
+  title           String
+  description     String
+  points          Int
+  environment_url String
+  hint            String?
+
+  flags           Flag[]
+  submissions     Submission[]
+
+  @@index([points])
+}
+
+model Flag {
+  id          String     @id @default(cuid())
+  challenge_id String
+  flag_value  String
+
+  challenge   Challenge  @relation(fields: [challenge_id], references: [id], onDelete: Cascade)
+  submissions Submission[]
+
+  @@index([challenge_id])
+}
+
+model Submission {
+  id           String   @id @default(cuid())
+  team_id      String
+  challenge_id String
+  flag_id      String
+  is_correct   Boolean  @default(false)
+  attempts     Int      @default(0)
+  timestamp    DateTime @default(now())
+
+  team         Team      @relation(fields: [team_id], references: [id], onDelete: Cascade)
+  challenge    Challenge @relation(fields: [challenge_id], references: [id], onDelete: Cascade)
+  flag         Flag      @relation(fields: [flag_id], references: [id], onDelete: Cascade)
+
+  @@unique([team_id, challenge_id, flag_id])
+  @@index([team_id])
+  @@index([challenge_id])
+}
+

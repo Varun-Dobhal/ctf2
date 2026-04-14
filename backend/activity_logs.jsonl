@@ -1,0 +1,8 @@
+{"id":"d1e433ce-3f25-4229-a4cc-da1dd8e2baa3","timestamp":"2026-04-14T22:43:31.681Z","teamId":"Varun","eventType":"login","requestIp":"::ffff:127.0.0.1","location":"Local Network","details":"Team logged in"}
+{"id":"70596186-cb2b-4e86-842e-47e78f1b0de7","timestamp":"2026-04-14T22:43:36.802Z","teamId":"cmnz7bc20000ao3hgzx5bbwzj","eventType":"submit","requestIp":"::ffff:127.0.0.1","location":"Local Network","details":"Flag submitted for challenge 'Warmup: Hello Flag' - Incorrect"}
+{"id":"80cc02fe-0b5e-4bd6-9da0-2624f31a8d68","timestamp":"2026-04-14T22:43:50.547Z","teamId":"admin","eventType":"login","requestIp":"::ffff:127.0.0.1","location":"Local Network","details":"Team logged in"}
+{"id":"80da8f50-fee7-4c52-a304-010d7db9909d","timestamp":"2026-04-14T22:44:49.408Z","teamId":"Varun","eventType":"login","requestIp":"::ffff:127.0.0.1","location":"Local Network","details":"Team logged in"}
+{"id":"a69e732d-b984-42cd-8149-2666feacb353","timestamp":"2026-04-14T22:45:05.735Z","teamId":"Varun","eventType":"login","requestIp":"::ffff:127.0.0.1","location":"Local Network","details":"Team logged in"}
+{"id":"0e28e80a-7806-42ce-a496-2a776889e6b9","timestamp":"2026-04-14T22:45:41.561Z","teamId":"admin","eventType":"login","requestIp":"::ffff:127.0.0.1","location":"Local Network","details":"Team logged in"}
+{"id":"b93c9aa9-d6a5-4d82-bf1a-5310893983b6","timestamp":"2026-04-14T22:47:04.521Z","teamId":"Varun","eventType":"login","requestIp":"::ffff:127.0.0.1","location":"Local Network","details":"Team logged in"}
+{"id":"4c89636e-1395-40da-a4a3-2d87493370c5","timestamp":"2026-04-14T22:47:29.079Z","teamId":"Varun","eventType":"login","requestIp":"::ffff:127.0.0.1","location":"Local Network","details":"Team logged in"}
